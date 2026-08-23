@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+frames/
+image/
+output/
+temp/
+output_frames/
